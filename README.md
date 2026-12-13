@@ -57,7 +57,6 @@ Being precise about this matters, because the interface is complete and the back
 - "Encryption" sets a flag and stores the password on the file record, then asks for it before download. No bytes are encrypted.
 - Downloads generate a placeholder text file rather than returning an uploaded file, because nothing is stored.
 - Share access is recorded on the file record and shown in the interface. No email or link is sent.
-- `securefiles_final_v2.zip` is an earlier export of the same files, kept in the repo by accident.
 
 ## What I would do next
 
